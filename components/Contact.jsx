@@ -1,0 +1,157 @@
+"use client";
+
+import { useState } from "react";
+import Footer from "./Footer";
+
+const Contact = () => {
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    message: "",
+  });
+
+  const [success, setSuccess] = useState("");
+
+  const handleChange = (e) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    if (!form.name || !form.email || !form.message) {
+      alert("Please fill all fields");
+      return;
+    }
+
+    setSuccess("Message sent successfully!");
+
+    setForm({
+      name: "",
+      email: "",
+      message: "",
+    });
+  };
+
+  return (
+    <>
+      <div className=" sticky to-0% z-8">
+        <section id="contact" className="bg-[#F8F9FB] py-24">
+          <div className="max-w-7xl mx-auto px-6">
+
+            <div className="text-center mb-16">
+              <p className="text-indigo-600 font-semibold uppercase tracking-widest">
+                Contact
+              </p>
+
+              <h2 className="text-5xl font-bold text-gray-900 mt-3">
+                Let's Build Something Amazing
+              </h2>
+
+              <p className="text-gray-500 mt-4 max-w-2xl mx-auto">
+                Have a project in mind? We'd love to hear your ideas and help turn them
+                into reality.
+              </p>
+            </div>
+
+            <div className="grid lg:grid-cols-2 gap-12">
+
+              {/* Left Side */}
+              <div className="bg-white rounded-3xl p-10 shadow-sm">
+
+                <h3 className="text-2xl font-bold text-gray-900">
+                  Get in Touch
+                </h3>
+
+                <p className="text-gray-500 mt-4 leading-7">
+                  Feel free to contact us for projects, collaborations, or just to say
+                  hello.
+                </p>
+
+                <div className="mt-10 space-y-8">
+
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Email</h4>
+                    <p className="text-gray-500 mt-1">
+                      hello@wecreatorz.com
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Phone</h4>
+                    <p className="text-gray-500 mt-1">
+                      +91 98765 43210
+                    </p>
+                  </div>
+
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Location</h4>
+                    <p className="text-gray-500 mt-1">
+                      Chennai, Tamil Nadu, India
+                    </p>
+                  </div>
+
+                </div>
+
+              </div>
+
+              {/* Right Side */}
+              <form
+                onSubmit={handleSubmit}
+                className="bg-white rounded-3xl p-10 shadow-sm space-y-6"
+              >
+
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name"
+                  value={form.name}
+                  onChange={handleChange}
+                  className="w-full border border-gray-200 rounded-xl px-5 py-4 outline-none focus:border-indigo-600 transition"
+                />
+
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email"
+                  value={form.email}
+                  onChange={handleChange}
+                  className="w-full border border-gray-200 rounded-xl px-5 py-4 outline-none focus:border-indigo-600 transition"
+                />
+
+                <textarea
+                  rows={6}
+                  name="message"
+                  placeholder="Tell us about your project..."
+                  value={form.message}
+                  onChange={handleChange}
+                  className="w-full border border-gray-200 rounded-xl px-5 py-4 outline-none resize-none focus:border-indigo-600 transition"
+                ></textarea>
+
+                <button
+                  type="submit"
+                  className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-4 rounded-xl font-semibold transition"
+                >
+                  Send Message
+                </button>
+
+                {success && (
+                  <p className="text-center text-green-600 font-medium">
+                    {success}
+                  </p>
+                )}
+
+              </form>
+
+            </div>
+
+          </div>
+        </section>
+        <Footer />
+      </div>
+
+    </>
+  );
+};
+
+export default Contact;
