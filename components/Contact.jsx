@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { useState } from "react";
 import Footer from "./Footer";
 
@@ -39,7 +40,13 @@ const Contact = () => {
         <section id="contact" className="bg-[#F8F9FB] py-24">
           <div className="max-w-7xl mx-auto px-6">
 
-            <div className="text-center mb-16">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.55 }}
+              className="text-center mb-16"
+            >
               <p className="text-indigo-600 font-semibold uppercase tracking-widest">
                 Contact
               </p>
@@ -52,12 +59,18 @@ const Contact = () => {
                 Have a project in mind? We'd love to hear your ideas and help turn them
                 into reality.
               </p>
-            </div>
+            </motion.div>
 
             <div className="grid lg:grid-cols-2 gap-12">
 
               {/* Left Side */}
-              <div className="bg-white rounded-3xl p-10 shadow-sm">
+              <motion.div
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6 }}
+                className="bg-white rounded-3xl p-10 shadow-sm"
+              >
 
                 <h3 className="text-2xl font-bold text-gray-900">
                   Get in Touch
@@ -93,10 +106,14 @@ const Contact = () => {
 
                 </div>
 
-              </div>
+              </motion.div>
 
               {/* Right Side */}
-              <form
+              <motion.form
+                initial={{ opacity: 0, x: 20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, delay: 0.08 }}
                 onSubmit={handleSubmit}
                 className="bg-white rounded-3xl p-10 shadow-sm space-y-6"
               >
@@ -141,7 +158,7 @@ const Contact = () => {
                   </p>
                 )}
 
-              </form>
+              </motion.form>
 
             </div>
 

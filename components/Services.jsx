@@ -1,3 +1,6 @@
+"use client";
+
+import { motion } from "framer-motion";
 import { Palette, Code2, Megaphone, Smartphone } from "lucide-react";
 
 const services = [
@@ -82,8 +85,12 @@ export default function Services() {
 
           {services.map((service, index) => (
 
-            <div
+            <motion.div
               key={index}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, delay: index * 0.08 }}
               className={`grid lg:grid-cols-2 gap-16 items-center ${
                 index % 2 !== 0 ? "lg:[&>*:first-child]:order-2" : ""
               }`}
@@ -91,7 +98,11 @@ export default function Services() {
 
               {/* Service Card */}
 
-              <div
+              <motion.div
+                initial={{ opacity: 0, x: index % 2 === 0 ? -60 : 60 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.7, delay: index * 0.08 }}
                 className="relative h-[420px] rounded-3xl overflow-hidden shadow-xl group"
                 style={{
                   backgroundImage: `url(${service.image})`,
@@ -128,11 +139,16 @@ export default function Services() {
 
                 </div>
 
-              </div>
+              </motion.div>
 
               {/* Description */}
 
-              <div>
+              <motion.div
+                initial={{ opacity: 0, x: index % 2 === 0 ? 60 : -60 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.7, delay: index * 0.08 + 0.08 }}
+              >
 
                 <h3 className="text-4xl font-bold">
 
@@ -161,9 +177,9 @@ export default function Services() {
 
                 </div>
 
-              </div>
+              </motion.div>
 
-            </div>
+            </motion.div>
 
           ))}
 

@@ -1,5 +1,7 @@
+"use client";
+
 import Image from "next/image";
-import Footer from "./Footer";
+import { motion } from "framer-motion";
 
 const projects = [
   { img: "/port.png", title: "Portfolio Website", href: "https://my-portfolio-kameshwar.vercel.app/" },
@@ -36,8 +38,12 @@ const Portfolio = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {projects.map((project, index) => (
-              <div
+              <motion.div
                 key={index}
+                initial={{ opacity: 0, y: 28 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, delay: index * 0.07 }}
                 className="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300"
               >
                 <Image
@@ -62,7 +68,7 @@ const Portfolio = () => {
                   </a>
 
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
 

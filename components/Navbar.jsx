@@ -1,15 +1,37 @@
 const Navbar = () => {
   return (
-    <nav className="flex justify-between items-center px-10 py-5 shadow-md bg-white sticky top-0 z-50">
-      <h1 className="text-2xl font-bold text-indigo-600">
-        We Creatorz
-      </h1>
+    <nav className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+        <a href="#hero" className="text-2xl font-bold tracking-tight text-indigo-600">
+          We Creatorz
+        </a>
 
-      <div className="flex gap-8 font-medium">
-        <a href="#hero" className="hover:text-indigo-600">Home</a>
-        <a href="#services" className="hover:text-indigo-600">Services</a>
-        <a href="#portfolio" className="hover:text-indigo-600">Portfolio</a>
-        <a href="#contact" className="hover:text-indigo-600">Contact</a>
+        <div className="hidden items-center gap-2 rounded-full border border-slate-200 bg-slate-50/80 p-2 md:flex">
+          <a
+            href="#"
+            className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-indigo-600 hover:text-white"
+          >
+            Home
+          </a>
+          <a
+            href="#services"
+            className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-indigo-600 hover:text-white"
+          >
+            Services
+          </a>
+          <a
+            href="#portfolio"
+            className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-indigo-600 hover:text-white"
+          >
+            Portfolio
+          </a>
+          <a
+            href="#contact"
+            className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-indigo-600 hover:text-white"
+          >
+            Contact
+          </a>
+        </div>
       </div>
     </nav>
   );
