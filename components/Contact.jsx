@@ -36,9 +36,9 @@ const Contact = () => {
 
   return (
     <>
-      <div className=" sticky to-0% z-8">
-        <section id="contact" className="bg-[#F8F9FB] py-24">
-          <div className="max-w-7xl mx-auto px-6">
+      <div className="sticky to-0% z-8">
+        <section id="contact" className="bg-[#F8F9FB] py-16 sm:py-20 lg:py-24">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -51,17 +51,17 @@ const Contact = () => {
                 Contact
               </p>
 
-              <h2 className="text-5xl font-bold text-gray-900 mt-3">
+              <h2 className="mt-3 text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
                 Let's Build Something Amazing
               </h2>
 
-              <p className="text-gray-500 mt-4 max-w-2xl mx-auto">
+              <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-500 sm:text-base">
                 Have a project in mind? We'd love to hear your ideas and help turn them
                 into reality.
               </p>
             </motion.div>
 
-            <div className="grid lg:grid-cols-2 gap-12">
+            <div className="grid gap-6 lg:grid-cols-2 lg:gap-12">
 
               {/* Left Side */}
               <motion.div
@@ -69,7 +69,7 @@ const Contact = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6 }}
-                className="bg-white rounded-3xl p-10 shadow-sm"
+                className="rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:p-10"
               >
 
                 <h3 className="text-2xl font-bold text-gray-900">
@@ -115,7 +115,7 @@ const Contact = () => {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6, delay: 0.08 }}
                 onSubmit={handleSubmit}
-                className="bg-white rounded-3xl p-10 shadow-sm space-y-6"
+                className="space-y-6 rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:p-10"
               >
 
                 <input

@@ -60,28 +60,28 @@ export default function Services() {
       id="services"
       className="py-24 bg-gradient-to-b from-white via-slate-50 to-white sticky -top-400 z-2"
     >
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
         {/* Heading */}
 
-        <div className="text-center mb-24">
+        <div className="text-center mb-12 sm:mb-16 md:mb-24">
 
-          <p className="text-indigo-600 uppercase tracking-[5px] font-semibold">
+          <p className="text-indigo-600 uppercase tracking-[5px] font-semibold text-sm sm:text-base">
             SERVICES
           </p>
 
-          <h2 className="text-5xl font-bold mt-4">
+          <h2 className="text-3xl font-bold mt-4 sm:text-4xl md:text-5xl">
             Crafting Digital Experiences
           </h2>
 
-          <p className="text-gray-500 max-w-2xl mx-auto mt-6 leading-8">
+          <p className="text-gray-500 max-w-2xl mx-auto mt-4 leading-7 text-sm sm:mt-6 sm:text-base md:leading-8">
             We combine creativity, technology and strategy to build products
             that help businesses grow and stand out in the digital world.
           </p>
 
         </div>
 
-        <div className="space-y-24">
+        <div className="space-y-12 sm:space-y-16 md:space-y-24">
 
           {services.map((service, index) => (
 
@@ -91,7 +91,7 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.55, delay: index * 0.08 }}
-              className={`grid lg:grid-cols-2 gap-16 items-center ${
+              className={`grid gap-6 items-center lg:grid-cols-2 lg:gap-16 ${
                 index % 2 !== 0 ? "lg:[&>*:first-child]:order-2" : ""
               }`}
             >
@@ -103,7 +103,7 @@ export default function Services() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.7, delay: index * 0.08 }}
-                className="relative h-[420px] rounded-3xl overflow-hidden shadow-xl group"
+                className="relative h-[280px] overflow-hidden rounded-3xl shadow-xl group sm:h-[340px] lg:h-[420px]"
                 style={{
                   backgroundImage: `url(${service.image})`,
                   backgroundSize: "cover",
@@ -117,21 +117,21 @@ export default function Services() {
 
                 {/* Content */}
 
-                <div className="relative z-10 h-full flex flex-col justify-end p-10 text-white">
+                <div className="relative z-10 flex h-full flex-col justify-end p-6 text-white sm:p-8 lg:p-10">
 
-                  <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center mb-6">
+                  <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/20 backdrop-blur-md sm:mb-6 sm:h-16 sm:w-16">
 
                     {service.icon}
 
                   </div>
 
-                  <h3 className="text-3xl font-bold">
+                  <h3 className="text-2xl font-bold sm:text-3xl">
 
                     {service.title}
 
                   </h3>
 
-                  <button className="mt-6 w-fit bg-white text-black px-6 py-3 rounded-full hover:bg-indigo-600 hover:text-white transition">
+                  <button className="mt-5 w-fit rounded-full bg-white px-5 py-2.5 text-sm font-medium text-black transition hover:bg-indigo-600 hover:text-white sm:mt-6 sm:px-6 sm:py-3">
 
                     Learn More →
 
@@ -150,19 +150,19 @@ export default function Services() {
                 transition={{ duration: 0.7, delay: index * 0.08 + 0.08 }}
               >
 
-                <h3 className="text-4xl font-bold">
+                <h3 className="text-2xl font-bold sm:text-3xl lg:text-4xl">
 
                   {service.title}
 
                 </h3>
 
-                <p className="mt-6 text-gray-600 leading-8">
+                <p className="mt-4 text-sm leading-7 text-gray-600 sm:mt-6 sm:text-base lg:leading-8">
 
                   {service.desc}
 
                 </p>
 
-                <div className="grid grid-cols-2 gap-4 mt-8">
+                <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 sm:mt-8">
 
                   {service.features.map((item, i) => (
 

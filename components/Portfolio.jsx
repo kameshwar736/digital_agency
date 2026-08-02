@@ -27,16 +27,16 @@ const Portfolio = () => {
         <div className="max-w-7xl mx-auto px-10">
 
         <div >
-            <h2 className="text-4xl font-bold text-center">
+            <h2 className="text-3xl font-bold text-center sm:text-4xl">
             Our Portfolio
           </h2>
 
-          <p className="text-center text-gray-600 mt-3">
+          <p className="mt-3 text-center text-sm text-gray-600 sm:text-base">
             Some of our recent projects.
           </p>
         </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {projects.map((project, index) => (
               <motion.div
                 key={index}

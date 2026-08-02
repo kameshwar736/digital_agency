@@ -21,36 +21,30 @@ const Hero = () => {
 
       <div className="absolute inset-0 bg-black/60"></div>
 
-      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 text-white md:grid-cols-2">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-8 px-4 text-white sm:px-6 md:grid-cols-2 md:gap-10">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
+          className="text-center md:text-left"
         >
-          <p className="mb-2 text-2xl font-semibold text-yellow-400">We Creatorz</p>
+          <p className="mb-2 text-xl font-semibold text-yellow-400 sm:text-2xl">We Creatorz</p>
 
-          <h1 className="text-5xl font-bold leading-tight md:text-6xl">
+          <h1 className="text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
             We Build Beautiful Digital Experiences
           </h1>
 
-          <p className="mt-6 text-lg text-gray-200">
+          <p className="mt-4 text-base text-gray-200 sm:mt-6 sm:text-lg">
             We create modern websites, branding, and digital solutions that help
             businesses grow online.
           </p>
 
-          <div className="mt-8 flex gap-4">
-            {/* <button className="rounded-lg bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200">
-              
-            </button> */}
-            <a href="#contact" className="rounded-lg bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200">
+          <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:gap-4">
+            <a href="#contact" className="rounded-lg bg-white px-6 py-3 text-center font-semibold text-black transition hover:bg-gray-200">
               Get Started
             </a>
 
-            {/* <button className="rounded-lg border border-white px-6 py-3 transition hover:bg-white hover:text-black">
-              View Work
-            </button> */}
-
-            <a href="#portfolio" className="rounded-lg border border-white px-6 py-3 transition hover:bg-white hover:text-black ">
+            <a href="#portfolio" className="rounded-lg border border-white px-6 py-3 text-center transition hover:bg-white hover:text-black">
               View Work
             </a>
           </div>
