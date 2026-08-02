@@ -37,7 +37,7 @@ const Contact = () => {
   return (
     <>
       <div className="sticky to-0% z-8">
-        <section id="contact" className="bg-[#F8F9FB] py-16 sm:py-20 lg:py-24">
+        <section id="contact" className="bg-[#F8F9FB] py-16 dark:bg-black sm:py-20 lg:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
             <motion.div
@@ -47,15 +47,15 @@ const Contact = () => {
               transition={{ duration: 0.55 }}
               className="text-center mb-16"
             >
-              <p className="text-indigo-600 font-semibold uppercase tracking-widest">
+              <p className="text-indigo-600 font-semibold uppercase tracking-widest dark:text-indigo-400">
                 Contact
               </p>
 
-              <h2 className="mt-3 text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
+              <h2 className="mt-3 text-3xl font-bold text-gray-900 dark:text-white sm:text-4xl lg:text-5xl">
                 Let's Build Something Amazing
               </h2>
 
-              <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-500 sm:text-base">
+              <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-500 dark:text-slate-300 sm:text-base">
                 Have a project in mind? We'd love to hear your ideas and help turn them
                 into reality.
               </p>
@@ -69,14 +69,14 @@ const Contact = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6 }}
-                className="rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:p-10"
+                className="rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-800 dark:text-slate-100 sm:p-8 lg:p-10"
               >
 
-                <h3 className="text-2xl font-bold text-gray-900">
+                <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
                   Get in Touch
                 </h3>
 
-                <p className="text-gray-500 mt-4 leading-7">
+                <p className="mt-4 leading-7 text-gray-500 dark:text-slate-300">
                   Feel free to contact us for projects, collaborations, or just to say
                   hello.
                 </p>
@@ -84,7 +84,7 @@ const Contact = () => {
                 <div className="mt-10 space-y-8">
 
                   <div>
-                    <h4 className="font-semibold text-gray-900">Email</h4>
+                    <h4 className="font-semibold text-gray-900 dark:text-white">Email</h4>
                     <p className="text-gray-500 mt-1">
                       hello@wecreatorz.com
                     </p>
@@ -115,7 +115,7 @@ const Contact = () => {
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6, delay: 0.08 }}
                 onSubmit={handleSubmit}
-                className="space-y-6 rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:p-10"
+                className="space-y-6 rounded-3xl bg-white p-6 shadow-sm dark:bg-slate-800 sm:p-8 lg:p-10"
               >
 
                 <input

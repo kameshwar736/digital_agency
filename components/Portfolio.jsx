@@ -23,15 +23,15 @@ const handleVisit = (e) => {
 const Portfolio = () => {
   return (
     <>
-      <section id="portfolio" className="py-20 bg-white sticky -top-35 z-5">
-        <div className="max-w-7xl mx-auto px-10">
+      <section id="portfolio" className="bg-white py-16 dark:bg-black sm:py-20 sticky -top-35 z-5">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
 
         <div >
-            <h2 className="text-3xl font-bold text-center sm:text-4xl">
+            <h2 className="text-center text-3xl font-bold text-slate-900 dark:text-white sm:text-4xl">
             Our Portfolio
           </h2>
 
-          <p className="mt-3 text-center text-sm text-gray-600 sm:text-base">
+          <p className="mt-3 text-center text-sm text-gray-600 dark:text-slate-300 sm:text-base">
             Some of our recent projects.
           </p>
         </div>
@@ -44,7 +44,7 @@ const Portfolio = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.5, delay: index * 0.07 }}
-                className="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition duration-300"
+                className="overflow-hidden rounded-xl bg-slate-50 shadow-lg transition duration-300 hover:scale-105 dark:bg-slate-900"
               >
                 <Image
                   src={project.img}
@@ -55,7 +55,7 @@ const Portfolio = () => {
                 />
 
                 <div className="p-5 flex justify-between items-center">
-                  <h3 className="text-xl font-semibold">
+                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
                     {project.title}
                   </h3>
                   <a

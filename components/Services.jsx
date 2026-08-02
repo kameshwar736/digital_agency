@@ -58,7 +58,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="py-24 bg-gradient-to-b from-white via-slate-50 to-white sticky -top-400 z-2"
+      className=" sticky -top-400 z-2 py-16 bg-gradient-to-b from-white via-slate-50 to-white dark:from-black dark:via-black dark:to-black sm:py-20 md:py-24"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
@@ -66,15 +66,15 @@ export default function Services() {
 
         <div className="text-center mb-12 sm:mb-16 md:mb-24">
 
-          <p className="text-indigo-600 uppercase tracking-[5px] font-semibold text-sm sm:text-base">
+          <p className="text-indigo-600 uppercase tracking-[5px] font-semibold text-sm sm:text-base dark:text-indigo-400">
             SERVICES
           </p>
 
-          <h2 className="text-3xl font-bold mt-4 sm:text-4xl md:text-5xl">
+          <h2 className="text-3xl font-bold mt-4 text-slate-900 dark:text-white sm:text-4xl md:text-5xl">
             Crafting Digital Experiences
           </h2>
 
-          <p className="text-gray-500 max-w-2xl mx-auto mt-4 leading-7 text-sm sm:mt-6 sm:text-base md:leading-8">
+          <p className="text-gray-500 max-w-2xl mx-auto mt-4 leading-7 text-sm dark:text-slate-300 sm:mt-6 sm:text-base md:leading-8">
             We combine creativity, technology and strategy to build products
             that help businesses grow and stand out in the digital world.
           </p>
@@ -125,7 +125,7 @@ export default function Services() {
 
                   </div>
 
-                  <h3 className="text-2xl font-bold sm:text-3xl">
+                  <h3 className="text-2xl font-bold text-white sm:text-3xl">
 
                     {service.title}
 
@@ -150,13 +150,13 @@ export default function Services() {
                 transition={{ duration: 0.7, delay: index * 0.08 + 0.08 }}
               >
 
-                <h3 className="text-2xl font-bold sm:text-3xl lg:text-4xl">
+                <h3 className="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl lg:text-4xl">
 
                   {service.title}
 
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-gray-600 sm:mt-6 sm:text-base lg:leading-8">
+                <p className="mt-4 text-sm leading-7 text-gray-600 dark:text-slate-300 sm:mt-6 sm:text-base lg:leading-8">
 
                   {service.desc}
 
@@ -168,7 +168,7 @@ export default function Services() {
 
                     <div
                       key={i}
-                      className="bg-white border border-gray-200 rounded-xl px-5 py-4 shadow-sm hover:shadow-md transition"
+                      className="rounded-xl border border-gray-200 bg-white px-5 py-4 shadow-sm transition hover:shadow-md dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                     >
                       ✓ {item}
                     </div>
