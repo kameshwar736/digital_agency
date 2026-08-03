@@ -32,10 +32,10 @@ https://digital-agency-mu-two.vercel.app/
 
 ## 📸 Preview
 
-(./assets/page1.png)
-(./assets/page2.png)
-(./assets/page3.png)
-(./assets/page4.png)
+![We Creatorz Preview1](./assets/page1.png)
+![We Creatorz Preview2](./assets/page2.png)
+![We Creatorz Preview3](./assets/page3.png)
+![We Creatorz Preview4](./assets/page4.png)
 ---
 
 ## ✨ Features
