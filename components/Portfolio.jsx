@@ -23,7 +23,7 @@ const handleVisit = (e) => {
 const Portfolio = () => {
   return (
     <>
-      <section id="portfolio" className="bg-white py-16 dark:bg-black sm:py-20 sticky -top-35 z-5">
+      <section id="portfolio" className="bg-white py-16 dark:bg-black sm:py-20 lg:sticky lg:-top-40 md:sticky md:top-0 z-5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
 
         <div >

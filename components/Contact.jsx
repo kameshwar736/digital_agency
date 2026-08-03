@@ -36,7 +36,7 @@ const Contact = () => {
 
   return (
     <>
-      <div className="sticky to-0% z-8">
+      <div className="md:sticky md:top-0 z-8">
         <section id="contact" className="bg-[#F8F9FB] py-16 dark:bg-black sm:py-20 lg:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
 

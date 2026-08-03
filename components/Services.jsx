@@ -56,9 +56,10 @@ const services = [
 
 export default function Services() {
   return (
+    <>
     <section
       id="services"
-      className=" sticky -top-400 z-2 py-16 bg-gradient-to-b from-white via-slate-50 to-white dark:from-black dark:via-black dark:to-black sm:py-20 md:py-24"
+      className="lg:sticky lg:-top-400 md:sticky md:top-0 z-2 py-16 bg-gradient-to-b from-white via-slate-50 to-white dark:from-black dark:via-black dark:to-black sm:py-20 md:py-24"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
@@ -187,5 +188,6 @@ export default function Services() {
 
       </div>
     </section>
+    </>
   );
 }

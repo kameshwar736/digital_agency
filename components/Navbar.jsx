@@ -39,7 +39,7 @@ const Navbar = () => {
 
         <div className="hidden items-center gap-2 rounded-full border border-slate-200 bg-slate-50/80 p-2 md:flex dark:border-slate-800 dark:bg-slate-900/80">
           <a
-            href="#hero"
+            href="#"
             className="rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-indigo-600 hover:text-white"
           >
             Home
@@ -62,15 +62,16 @@ const Navbar = () => {
           >
             Contact
           </a>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-700 transition hover:bg-slate-900 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+          >
+            {theme === "light" ? "Dark" : "Light"}
+          </button>
         </div>
 
-        <button
-          type="button"
-          onClick={toggleTheme}
-          className="rounded-full border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-700 transition hover:bg-slate-900 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-        >
-          {theme === "light" ? "Dark" : "Light"}
-        </button>
+
       </div>
 
       {isOpen && (
@@ -88,6 +89,10 @@ const Navbar = () => {
             <a href="#contact" className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">
               Contact
             </a>
+             <button
+            type="button"
+            onClick={toggleTheme}
+            className="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" >  {theme === "light" ? "Dark" : "Light"}</button>
           </div>
         </div>
       )}
