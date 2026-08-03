@@ -13,7 +13,150 @@ yarn dev
 pnpm dev
 # or
 bun dev
+
+
 ```
+
+
+# 🚀 We Creatorz
+
+A modern and responsive **Digital Marketing Agency** website built with **Next.js**, **React**, **Tailwind CSS**, and **Framer Motion**. The website showcases agency services, portfolio, company information, and a professional contact section with smooth animations and a premium user experience.
+
+---
+
+## 🌐 Live Demo
+
+https://digital-agency-mu-two.vercel.app/
+
+---
+
+## 📸 Preview
+
+(./assets/page1.png)
+(./assets/page2.png)
+(./assets/page3.png)
+(./assets/page4.png)
+---
+
+## ✨ Features
+
+- Modern Hero Section with Background Video
+- Responsive Navigation Bar
+- Professional Services Section
+- Portfolio Showcase
+- About Company Section
+- Contact Form
+- Minimal Footer
+- Smooth Scroll Navigation
+- Framer Motion Animations
+- Mobile Responsive Design
+- SEO Friendly
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js 15
+- React.js
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```
+app/
+components/
+public/
+styles/
+```
+
+---
+
+## 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/kameshwar736/digital_agency.git
+```
+
+Go into the project
+
+```bash
+cd digital_agency
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Open
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📱 Responsive
+
+- Desktop
+- Tablet
+- Mobile
+
+---
+
+## 📌 Sections
+
+- Hero
+- Services
+- Portfolio
+- About
+- Contact
+- Footer
+
+---
+
+## 🎯 Future Improvements
+
+- CMS Integration
+- Blog Section
+- Multi-language Support
+- Testimonials
+- Pricing Section
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Kameshwar T**
+
+GitHub:
+https://github.com/kameshwar736
+
+LinkedIn:
+https://www.linkedin.com/in/kameshwar-t-147aab377/
+
+Email:
+kameshwart736@gmail.com
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
